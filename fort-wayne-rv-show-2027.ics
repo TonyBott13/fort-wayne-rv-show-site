@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fort Wayne RV Show//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:fort-wayne-rv-show-2027@fwrvshow.com
+SEQUENCE:1
+DTSTAMP:20261229T210153Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:🚐 Fort Wayne RV & Camping Show
+LOCATION:Allen County War Memorial Coliseum\, 4000 Parnell Ave\, Fort Wayne
+ \, IN 46805
+DESCRIPTION:Fort Wayne RV & Camping Show at Memorial Coliseum.\n\n🕚 SHOW
+  HOURS\nThu\, Jan 28: 11 am - 8 pm\nFri\, Jan 29: 11 am - 8 pm\nSat\, Jan 
+ 30: 11 am - 8 pm\nSun\, Jan 31: 11 am - 5 pm\n\n🎟️ TICKETS AT THE DOO
+ R\nAdults $12 · Seniors 60+ $10 · Kids 5-12 $3 · Under 5 FREE\nFamily D
+ ay Pass $25 (2 adults + up to 3 kids)\n\n🏕️ 2027 DEALERS\nBarton Lake
+  RV · Blue Compass RV Fort Wayne · Coplen's Coleman Camper Center · Sul
+ livan RV Sales and Service · Wana RV Center · Zoomer's RV of Indiana\n\n
+ Parking costs $8 per entry in the main lot\, $12 for preferred parking or 
+ $16 for an RV or bus.\n\n📍 Allen County War Memorial Coliseum\n4000 Par
+ nell Ave\, Fort Wayne\, IN 46805\n\n🔗 https://fwrvshow.com/
+URL:https://fwrvshow.com/
+END:VEVENT
+END:VCALENDAR
