@@ -95,3 +95,6 @@ body{font-size:17px;padding-bottom:66px}.lock{font-size:clamp(15px,4.2vw,21px)}h
  .pass b{font-size:23px}
  .timer strong{font-size:17px}
 }
+
+@media(min-width:751px){.dealers .dealer:nth-child(7){grid-column:2}}
+@media(max-width:750px){.dealers .dealer:nth-child(7){grid-column:1/-1;width:calc((100% - 12px)/2);justify-self:center}}
